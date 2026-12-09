@@ -337,4 +337,3 @@ pi.eval()
 
 - Li, J., Gibbons, R., & Ročková, V. (2025). *Deep Computerized Adaptive Testing*. arXiv:2502.19275. 코드: https://github.com/JiguangLi/deep_CAT
 - AI-Hub, 수학분야 학습자 역량 측정 데이터 (아이스크림에듀, 2021). https://www.aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&aihubDataSe=data&dataSetSn=133
-- 서강대학교 CSEG516 강화학습개론 강의 자료.
