@@ -1,7 +1,7 @@
 # 초4 수학 적응형 시험에서 강화학습 문항 선택은 MFI보다 나은가? — DQN / double DQN / PPO 실제 데이터 검증
 
 CSEG516 강화학습개론 · 1인 프로젝트 · 학번 `[학번]` · 이름 `[이름]`
-GitHub: `[GitHub 링크]`
+GitHub: https://github.com/rerorn2021/rl-project
 보고서(PPT): [report/RL_CAT_final.pptx](report/RL_CAT_final.pptx) · [report/RL_CAT_final.pdf](report/RL_CAT_final.pdf)
 
 ## 목차
@@ -238,9 +238,9 @@ PPO만 튜닝하고 DQN은 고정 설정이면 불공정하므로 **같은 규�
 
 ## 12. 학습된 모델 (다운로드)
 
-학습된 모델 44개를 저장소에 그대로 포함했다(개당 약 0.2 MB, 전체 약 9 MB). 아래 표의 링크를 GitHub에서 열어 **Download raw file**로 내려받거나, 저장소를 clone하면 `results/` 아래에 모두 들어 있다.
+학습된 모델 44개(개당 약 0.2 MB)는 데이터에서 추정한 문항 모수를 함께 담고 있어, 데이터 이용 규정 확인 후 공개 예정이다(현재 저장소에는 미포함). 같은 결과는 6절의 학습 명령으로 다시 만들 수 있다.
 
-- 일괄 링크: `[GitHub 링크]/tree/main/results` (모델 폴더: `rl`, `rl_pg`, `rl_ablation`, `rl_ext`, `rl_dqn_tune`, `rl_pg_tune`). 별도 저장소·드라이브 링크를 쓰면 `[모델 다운로드 링크]`
+- 일괄 링크: https://github.com/rerorn2021/rl-project/tree/main/results (모델 폴더: `rl`, `rl_pg`, `rl_ablation`, `rl_ext`, `rl_dqn_tune`, `rl_pg_tune`). 별도 저장소·드라이브 링크를 쓰면 `[모델 다운로드 링크]`
 - 같은 이름의 `.json`에 학습 곡선과 최종 평가가 있다.
 - 파일 이름 `ddqn_c0_s3.pt` = 알고리즘(dqn / ddqn / ppo), `c0`(기본 설정), 학습 seed.
 - **주 결과(8절)에 쓴 모델은 처음 15개**(`results/rl/`, `results/rl_pg/`)이고, 나머지는 9절 원인 분석과 11절 튜닝용이다.
