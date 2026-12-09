@@ -1,4 +1,4 @@
-# 초4 수학 적응형 시험에서 강화학습 문항 선택은 MFI보다 나은가? — DQN / double DQN / PPO 실제 데이터 검증
+# 초4 수학 적응형 시험에의 강화학습 문항 선택 방식 검증
 
 CSEG516 강화학습개론 · 1인 프로젝트 · 학번 `[학번]` · 이름 `[이름]`
 GitHub: https://github.com/rerorn2021/rl-project
