@@ -330,7 +330,6 @@ pi.eval()
 
 ## 14. 보고서
 
-- 발표 자료(PPT): [`report/RL_CAT_final.pptx`](report/RL_CAT_final.pptx)
 - PDF: [`report/RL_CAT_final.pdf`](report/RL_CAT_final.pdf)
 
 ## 15. 참고문헌
