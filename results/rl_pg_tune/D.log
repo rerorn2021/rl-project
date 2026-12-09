@@ -1,0 +1,9 @@
+[ppo c0 s100] ep    320  train len 14.66  ent 5.53  eval len 8.99  rmse 0.405  (25s)
+[ppo c0 s100] ep    640  train len 9.94  ent 4.01  eval len 6.83  rmse 0.406  (40s)
+[ppo c0 s100] ep    960  train len 9.28  ent 3.14  eval len 6.75  rmse 0.416  (53s)
+[ppo c0 s100] ep   1280  train len 7.06  ent 2.14  eval len 6.74  rmse 0.409  (64s)
+[ppo c0 s100] ep   1600  train len 8.34  ent 2.34  eval len 6.56  rmse 0.406  (75s)
+[ppo c0 s100] ep   1920  train len 6.44  ent 1.41  eval len 6.50  rmse 0.402  (85s)
+  final normal    len 6.63  reach 0.991  rmse 0.383
+  final empirical len 6.13  reach 0.998  rmse 0.371
+  final uniform   len 9.51  reach 0.955  rmse 0.464

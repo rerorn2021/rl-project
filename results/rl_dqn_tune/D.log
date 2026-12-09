@@ -1,0 +1,13 @@
+[ddqn c0 s100] ep    200  eps 0.76  eval len 10.75  time nanm  rmse 0.396  (41s)
+[ddqn c0 s100] ep    400  eps 0.53  eval len 7.95  time nanm  rmse 0.394  (101s)
+[ddqn c0 s100] ep    600  eps 0.29  eval len 8.29  time nanm  rmse 0.399  (143s)
+[ddqn c0 s100] ep    800  eps 0.05  eval len 8.01  time nanm  rmse 0.398  (181s)
+[ddqn c0 s100] ep   1000  eps 0.05  eval len 9.43  time nanm  rmse 0.382  (219s)
+[ddqn c0 s100] ep   1200  eps 0.05  eval len 10.13  time nanm  rmse 0.379  (259s)
+[ddqn c0 s100] ep   1400  eps 0.05  eval len 12.51  time nanm  rmse 0.360  (307s)
+[ddqn c0 s100] ep   1600  eps 0.05  eval len 10.52  time nanm  rmse 0.383  (356s)
+[ddqn c0 s100] ep   1800  eps 0.05  eval len 9.28  time nanm  rmse 0.391  (403s)
+[ddqn c0 s100] ep   2000  eps 0.05  eval len 9.41  time nanm  rmse 0.382  (450s)
+  final normal    len 9.21  time nanm  reach 0.995  rmse 0.379
+  final empirical len 8.83  time nanm  reach 0.989  rmse 0.391
+  final uniform   len 13.90  time nanm  reach 0.906  rmse 0.463

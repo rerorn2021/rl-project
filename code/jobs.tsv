@@ -1,0 +1,97 @@
+# 우선순위	결과json	로그	py 뒤 인자   (숫자가 작을수록 먼저)
+1	results/rl_ablation/c0_ep30k/ddqn_c0_s0.json	results/rl_ablation/c0_ep30k/logs/ddqn_c0_s0.log	code/dqn.py --algo ddqn --constrained 0 --seed 0 --episodes 30000 --train_dist normal --threads 1 --out results/rl_ablation/c0_ep30k
+1	results/rl_ablation/c0_ep30k/ddqn_c0_s1.json	results/rl_ablation/c0_ep30k/logs/ddqn_c0_s1.log	code/dqn.py --algo ddqn --constrained 0 --seed 1 --episodes 30000 --train_dist normal --threads 1 --out results/rl_ablation/c0_ep30k
+1	results/rl_ablation/c0_ep30k/ddqn_c0_s2.json	results/rl_ablation/c0_ep30k/logs/ddqn_c0_s2.log	code/dqn.py --algo ddqn --constrained 0 --seed 2 --episodes 30000 --train_dist normal --threads 1 --out results/rl_ablation/c0_ep30k
+1	results/rl_ablation/c0_ep30k/ddqn_c0_s3.json	results/rl_ablation/c0_ep30k/logs/ddqn_c0_s3.log	code/dqn.py --algo ddqn --constrained 0 --seed 3 --episodes 30000 --train_dist normal --threads 1 --out results/rl_ablation/c0_ep30k
+1	results/rl_ablation/c0_ep30k/ddqn_c0_s4.json	results/rl_ablation/c0_ep30k/logs/ddqn_c0_s4.log	code/dqn.py --algo ddqn --constrained 0 --seed 4 --episodes 30000 --train_dist normal --threads 1 --out results/rl_ablation/c0_ep30k
+1	results/rl_pg/ppo_c0_s0.json	results/rl_pg/logs/ppo_c0_s0.log	code/pg.py --constrained 0 --seed 0 --episodes 10000 --lr 3e-3 --ent 0 --threads 1 --out results/rl_pg
+1	results/rl_pg/ppo_c0_s1.json	results/rl_pg/logs/ppo_c0_s1.log	code/pg.py --constrained 0 --seed 1 --episodes 10000 --lr 3e-3 --ent 0 --threads 1 --out results/rl_pg
+1	results/rl_pg/ppo_c0_s2.json	results/rl_pg/logs/ppo_c0_s2.log	code/pg.py --constrained 0 --seed 2 --episodes 10000 --lr 3e-3 --ent 0 --threads 1 --out results/rl_pg
+1	results/rl_pg/ppo_c0_s3.json	results/rl_pg/logs/ppo_c0_s3.log	code/pg.py --constrained 0 --seed 3 --episodes 10000 --lr 3e-3 --ent 0 --threads 1 --out results/rl_pg
+1	results/rl_pg/ppo_c0_s4.json	results/rl_pg/logs/ppo_c0_s4.log	code/pg.py --constrained 0 --seed 4 --episodes 10000 --lr 3e-3 --ent 0 --threads 1 --out results/rl_pg
+1	results/rl_ablation/c0_unif10k/ddqn_c0_s0.json	results/rl_ablation/c0_unif10k/logs/ddqn_c0_s0.log	code/dqn.py --algo ddqn --constrained 0 --seed 0 --episodes 10000 --train_dist uniform --threads 1 --out results/rl_ablation/c0_unif10k
+1	results/rl_ablation/c0_unif10k/ddqn_c0_s1.json	results/rl_ablation/c0_unif10k/logs/ddqn_c0_s1.log	code/dqn.py --algo ddqn --constrained 0 --seed 1 --episodes 10000 --train_dist uniform --threads 1 --out results/rl_ablation/c0_unif10k
+1	results/rl_ablation/c0_unif10k/ddqn_c0_s2.json	results/rl_ablation/c0_unif10k/logs/ddqn_c0_s2.log	code/dqn.py --algo ddqn --constrained 0 --seed 2 --episodes 10000 --train_dist uniform --threads 1 --out results/rl_ablation/c0_unif10k
+1	results/rl_ablation/c0_unif10k/ddqn_c0_s3.json	results/rl_ablation/c0_unif10k/logs/ddqn_c0_s3.log	code/dqn.py --algo ddqn --constrained 0 --seed 3 --episodes 10000 --train_dist uniform --threads 1 --out results/rl_ablation/c0_unif10k
+1	results/rl_ablation/c0_unif10k/ddqn_c0_s4.json	results/rl_ablation/c0_unif10k/logs/ddqn_c0_s4.log	code/dqn.py --algo ddqn --constrained 0 --seed 4 --episodes 10000 --train_dist uniform --threads 1 --out results/rl_ablation/c0_unif10k
+1	results/rl_ext/dueling_ddqn/ddqn_c0_s0.json	results/rl_ext/logs/dueling_ddqn_c0_s0.log	code/dqn_ext.py --algo ddqn --constrained 0 --seed 0 --dueling 1 --episodes 10000 --threads 1 --out results/rl_ext/dueling_ddqn
+1	results/rl_ext/dueling_ddqn/ddqn_c0_s1.json	results/rl_ext/logs/dueling_ddqn_c0_s1.log	code/dqn_ext.py --algo ddqn --constrained 0 --seed 1 --dueling 1 --episodes 10000 --threads 1 --out results/rl_ext/dueling_ddqn
+1	results/rl_ext/dueling_ddqn/ddqn_c0_s2.json	results/rl_ext/logs/dueling_ddqn_c0_s2.log	code/dqn_ext.py --algo ddqn --constrained 0 --seed 2 --dueling 1 --episodes 10000 --threads 1 --out results/rl_ext/dueling_ddqn
+1	results/rl_ext/dueling_ddqn/ddqn_c0_s3.json	results/rl_ext/logs/dueling_ddqn_c0_s3.log	code/dqn_ext.py --algo ddqn --constrained 0 --seed 3 --dueling 1 --episodes 10000 --threads 1 --out results/rl_ext/dueling_ddqn
+1	results/rl_ext/dueling_ddqn/ddqn_c0_s4.json	results/rl_ext/logs/dueling_ddqn_c0_s4.log	code/dqn_ext.py --algo ddqn --constrained 0 --seed 4 --dueling 1 --episodes 10000 --threads 1 --out results/rl_ext/dueling_ddqn
+1	results/rl_ext/gamma095_ddqn/ddqn_c0_s0.json	results/rl_ext/logs/gamma095_ddqn_c0_s0.log	code/dqn_ext.py --algo ddqn --constrained 0 --seed 0 --gamma 0.95 --episodes 10000 --threads 1 --out results/rl_ext/gamma095_ddqn
+1	results/rl_ext/gamma095_ddqn/ddqn_c0_s1.json	results/rl_ext/logs/gamma095_ddqn_c0_s1.log	code/dqn_ext.py --algo ddqn --constrained 0 --seed 1 --gamma 0.95 --episodes 10000 --threads 1 --out results/rl_ext/gamma095_ddqn
+1	results/rl_ext/gamma095_ddqn/ddqn_c0_s2.json	results/rl_ext/logs/gamma095_ddqn_c0_s2.log	code/dqn_ext.py --algo ddqn --constrained 0 --seed 2 --gamma 0.95 --episodes 10000 --threads 1 --out results/rl_ext/gamma095_ddqn
+1	results/rl_ext/gamma095_ddqn/ddqn_c0_s3.json	results/rl_ext/logs/gamma095_ddqn_c0_s3.log	code/dqn_ext.py --algo ddqn --constrained 0 --seed 3 --gamma 0.95 --episodes 10000 --threads 1 --out results/rl_ext/gamma095_ddqn
+1	results/rl_ext/gamma095_ddqn/ddqn_c0_s4.json	results/rl_ext/logs/gamma095_ddqn_c0_s4.log	code/dqn_ext.py --algo ddqn --constrained 0 --seed 4 --gamma 0.95 --episodes 10000 --threads 1 --out results/rl_ext/gamma095_ddqn
+0.5	results/rl_pg_tune/E/ppo_c0_s100.json	results/rl_pg_tune/E.log	code/pg.py --constrained 0 --seed 100 --eval_seed 777 --episodes 2000 --eval_every 320 --curve_n 200 --lr 1e-2 --ent 0 --threads 1 --out results/rl_pg_tune/E
+1.8	results/headroom_tau/tau0.5_0_100.json	results/headroom_tau/logs/tau0.5_0.log	code/15_headroom_tau.py run 0.5 0 100
+1.8	results/headroom_tau/tau0.5_100_200.json	results/headroom_tau/logs/tau0.5_100.log	code/15_headroom_tau.py run 0.5 100 200
+1.8	results/headroom_tau/tau0.5_200_300.json	results/headroom_tau/logs/tau0.5_200.log	code/15_headroom_tau.py run 0.5 200 300
+1.8	results/headroom_tau/tau0.5_300_400.json	results/headroom_tau/logs/tau0.5_300.log	code/15_headroom_tau.py run 0.5 300 400
+1.8	results/headroom_tau/tau0.5_400_500.json	results/headroom_tau/logs/tau0.5_400.log	code/15_headroom_tau.py run 0.5 400 500
+1.8	results/headroom_tau/tau0.5_500_600.json	results/headroom_tau/logs/tau0.5_500.log	code/15_headroom_tau.py run 0.5 500 600
+1.8	results/headroom_tau/tau0.5_600_700.json	results/headroom_tau/logs/tau0.5_600.log	code/15_headroom_tau.py run 0.5 600 700
+1.8	results/headroom_tau/tau0.5_700_800.json	results/headroom_tau/logs/tau0.5_700.log	code/15_headroom_tau.py run 0.5 700 800
+1.8	results/headroom_tau/tau0.5_800_900.json	results/headroom_tau/logs/tau0.5_800.log	code/15_headroom_tau.py run 0.5 800 900
+1.8	results/headroom_tau/tau0.5_900_1000.json	results/headroom_tau/logs/tau0.5_900.log	code/15_headroom_tau.py run 0.5 900 1000
+1.8	results/headroom_tau/tau0.45_0_100.json	results/headroom_tau/logs/tau0.45_0.log	code/15_headroom_tau.py run 0.45 0 100
+1.8	results/headroom_tau/tau0.45_100_200.json	results/headroom_tau/logs/tau0.45_100.log	code/15_headroom_tau.py run 0.45 100 200
+1.8	results/headroom_tau/tau0.45_200_300.json	results/headroom_tau/logs/tau0.45_200.log	code/15_headroom_tau.py run 0.45 200 300
+1.8	results/headroom_tau/tau0.45_300_400.json	results/headroom_tau/logs/tau0.45_300.log	code/15_headroom_tau.py run 0.45 300 400
+1.8	results/headroom_tau/tau0.45_400_500.json	results/headroom_tau/logs/tau0.45_400.log	code/15_headroom_tau.py run 0.45 400 500
+1.8	results/headroom_tau/tau0.45_500_600.json	results/headroom_tau/logs/tau0.45_500.log	code/15_headroom_tau.py run 0.45 500 600
+1.8	results/headroom_tau/tau0.45_600_700.json	results/headroom_tau/logs/tau0.45_600.log	code/15_headroom_tau.py run 0.45 600 700
+1.8	results/headroom_tau/tau0.45_700_800.json	results/headroom_tau/logs/tau0.45_700.log	code/15_headroom_tau.py run 0.45 700 800
+1.8	results/headroom_tau/tau0.45_800_900.json	results/headroom_tau/logs/tau0.45_800.log	code/15_headroom_tau.py run 0.45 800 900
+1.8	results/headroom_tau/tau0.45_900_1000.json	results/headroom_tau/logs/tau0.45_900.log	code/15_headroom_tau.py run 0.45 900 1000
+1.8	results/headroom_tau/tau0.35_0_100.json	results/headroom_tau/logs/tau0.35_0.log	code/15_headroom_tau.py run 0.35 0 100
+1.8	results/headroom_tau/tau0.35_100_200.json	results/headroom_tau/logs/tau0.35_100.log	code/15_headroom_tau.py run 0.35 100 200
+1.8	results/headroom_tau/tau0.35_200_300.json	results/headroom_tau/logs/tau0.35_200.log	code/15_headroom_tau.py run 0.35 200 300
+1.8	results/headroom_tau/tau0.35_300_400.json	results/headroom_tau/logs/tau0.35_300.log	code/15_headroom_tau.py run 0.35 300 400
+1.8	results/headroom_tau/tau0.35_400_500.json	results/headroom_tau/logs/tau0.35_400.log	code/15_headroom_tau.py run 0.35 400 500
+1.8	results/headroom_tau/tau0.35_500_600.json	results/headroom_tau/logs/tau0.35_500.log	code/15_headroom_tau.py run 0.35 500 600
+1.8	results/headroom_tau/tau0.35_600_700.json	results/headroom_tau/logs/tau0.35_600.log	code/15_headroom_tau.py run 0.35 600 700
+1.8	results/headroom_tau/tau0.35_700_800.json	results/headroom_tau/logs/tau0.35_700.log	code/15_headroom_tau.py run 0.35 700 800
+1.8	results/headroom_tau/tau0.35_800_900.json	results/headroom_tau/logs/tau0.35_800.log	code/15_headroom_tau.py run 0.35 800 900
+1.8	results/headroom_tau/tau0.35_900_1000.json	results/headroom_tau/logs/tau0.35_900.log	code/15_headroom_tau.py run 0.35 900 1000
+1.9	results/headroom_tau/tau0.3_0_50.json	results/headroom_tau/logs/tau0.3_0.log	code/15_headroom_tau.py run 0.3 0 50
+1.9	results/headroom_tau/tau0.3_50_100.json	results/headroom_tau/logs/tau0.3_50.log	code/15_headroom_tau.py run 0.3 50 100
+1.9	results/headroom_tau/tau0.3_100_150.json	results/headroom_tau/logs/tau0.3_100.log	code/15_headroom_tau.py run 0.3 100 150
+1.9	results/headroom_tau/tau0.3_150_200.json	results/headroom_tau/logs/tau0.3_150.log	code/15_headroom_tau.py run 0.3 150 200
+1.9	results/headroom_tau/tau0.3_200_250.json	results/headroom_tau/logs/tau0.3_200.log	code/15_headroom_tau.py run 0.3 200 250
+1.9	results/headroom_tau/tau0.3_250_300.json	results/headroom_tau/logs/tau0.3_250.log	code/15_headroom_tau.py run 0.3 250 300
+1.9	results/headroom_tau/tau0.3_300_350.json	results/headroom_tau/logs/tau0.3_300.log	code/15_headroom_tau.py run 0.3 300 350
+1.9	results/headroom_tau/tau0.3_350_400.json	results/headroom_tau/logs/tau0.3_350.log	code/15_headroom_tau.py run 0.3 350 400
+1.9	results/headroom_tau/tau0.3_400_450.json	results/headroom_tau/logs/tau0.3_400.log	code/15_headroom_tau.py run 0.3 400 450
+1.9	results/headroom_tau/tau0.3_450_500.json	results/headroom_tau/logs/tau0.3_450.log	code/15_headroom_tau.py run 0.3 450 500
+1.9	results/headroom_tau/tau0.3_500_550.json	results/headroom_tau/logs/tau0.3_500.log	code/15_headroom_tau.py run 0.3 500 550
+1.9	results/headroom_tau/tau0.3_550_600.json	results/headroom_tau/logs/tau0.3_550.log	code/15_headroom_tau.py run 0.3 550 600
+1.9	results/headroom_tau/tau0.3_600_650.json	results/headroom_tau/logs/tau0.3_600.log	code/15_headroom_tau.py run 0.3 600 650
+1.9	results/headroom_tau/tau0.3_650_700.json	results/headroom_tau/logs/tau0.3_650.log	code/15_headroom_tau.py run 0.3 650 700
+1.9	results/headroom_tau/tau0.3_700_750.json	results/headroom_tau/logs/tau0.3_700.log	code/15_headroom_tau.py run 0.3 700 750
+1.9	results/headroom_tau/tau0.3_750_800.json	results/headroom_tau/logs/tau0.3_750.log	code/15_headroom_tau.py run 0.3 750 800
+1.9	results/headroom_tau/tau0.3_800_850.json	results/headroom_tau/logs/tau0.3_800.log	code/15_headroom_tau.py run 0.3 800 850
+1.9	results/headroom_tau/tau0.3_850_900.json	results/headroom_tau/logs/tau0.3_850.log	code/15_headroom_tau.py run 0.3 850 900
+1.9	results/headroom_tau/tau0.3_900_950.json	results/headroom_tau/logs/tau0.3_900.log	code/15_headroom_tau.py run 0.3 900 950
+1.9	results/headroom_tau/tau0.3_950_1000.json	results/headroom_tau/logs/tau0.3_950.log	code/15_headroom_tau.py run 0.3 950 1000
+1.9	results/headroom_tau/tau0.25_0_50.json	results/headroom_tau/logs/tau0.25_0.log	code/15_headroom_tau.py run 0.25 0 50
+1.9	results/headroom_tau/tau0.25_50_100.json	results/headroom_tau/logs/tau0.25_50.log	code/15_headroom_tau.py run 0.25 50 100
+1.9	results/headroom_tau/tau0.25_100_150.json	results/headroom_tau/logs/tau0.25_100.log	code/15_headroom_tau.py run 0.25 100 150
+1.9	results/headroom_tau/tau0.25_150_200.json	results/headroom_tau/logs/tau0.25_150.log	code/15_headroom_tau.py run 0.25 150 200
+1.9	results/headroom_tau/tau0.25_200_250.json	results/headroom_tau/logs/tau0.25_200.log	code/15_headroom_tau.py run 0.25 200 250
+1.9	results/headroom_tau/tau0.25_250_300.json	results/headroom_tau/logs/tau0.25_250.log	code/15_headroom_tau.py run 0.25 250 300
+1.9	results/headroom_tau/tau0.25_300_350.json	results/headroom_tau/logs/tau0.25_300.log	code/15_headroom_tau.py run 0.25 300 350
+1.9	results/headroom_tau/tau0.25_350_400.json	results/headroom_tau/logs/tau0.25_350.log	code/15_headroom_tau.py run 0.25 350 400
+1.9	results/headroom_tau/tau0.25_400_450.json	results/headroom_tau/logs/tau0.25_400.log	code/15_headroom_tau.py run 0.25 400 450
+1.9	results/headroom_tau/tau0.25_450_500.json	results/headroom_tau/logs/tau0.25_450.log	code/15_headroom_tau.py run 0.25 450 500
+1.9	results/headroom_tau/tau0.25_500_550.json	results/headroom_tau/logs/tau0.25_500.log	code/15_headroom_tau.py run 0.25 500 550
+1.9	results/headroom_tau/tau0.25_550_600.json	results/headroom_tau/logs/tau0.25_550.log	code/15_headroom_tau.py run 0.25 550 600
+1.9	results/headroom_tau/tau0.25_600_650.json	results/headroom_tau/logs/tau0.25_600.log	code/15_headroom_tau.py run 0.25 600 650
+1.9	results/headroom_tau/tau0.25_650_700.json	results/headroom_tau/logs/tau0.25_650.log	code/15_headroom_tau.py run 0.25 650 700
+1.9	results/headroom_tau/tau0.25_700_750.json	results/headroom_tau/logs/tau0.25_700.log	code/15_headroom_tau.py run 0.25 700 750
+1.9	results/headroom_tau/tau0.25_750_800.json	results/headroom_tau/logs/tau0.25_750.log	code/15_headroom_tau.py run 0.25 750 800
+1.9	results/headroom_tau/tau0.25_800_850.json	results/headroom_tau/logs/tau0.25_800.log	code/15_headroom_tau.py run 0.25 800 850
+1.9	results/headroom_tau/tau0.25_850_900.json	results/headroom_tau/logs/tau0.25_850.log	code/15_headroom_tau.py run 0.25 850 900
+1.9	results/headroom_tau/tau0.25_900_950.json	results/headroom_tau/logs/tau0.25_900.log	code/15_headroom_tau.py run 0.25 900 950
+1.9	results/headroom_tau/tau0.25_950_1000.json	results/headroom_tau/logs/tau0.25_950.log	code/15_headroom_tau.py run 0.25 950 1000

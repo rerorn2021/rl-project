@@ -1,0 +1,2 @@
+tau 0.25 [0,50) base: len 18.440 (0s)
+tau 0.25 [0,50) rollout: len 18.600 (743s)

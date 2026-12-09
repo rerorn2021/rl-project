@@ -1,0 +1,13 @@
+[ddqn c0 s4] ep   1000  eps 0.76  eval len 17.69  time nanm  rmse 0.386  (472s)
+[ddqn c0 s4] ep   2000  eps 0.53  eval len 15.24  time nanm  rmse 0.340  (978s)
+[ddqn c0 s4] ep   3000  eps 0.29  eval len 12.97  time nanm  rmse 0.360  (1399s)
+[ddqn c0 s4] ep   4000  eps 0.05  eval len 9.78  time nanm  rmse 0.361  (1757s)
+[ddqn c0 s4] ep   5000  eps 0.05  eval len 12.11  time nanm  rmse 0.360  (2170s)
+[ddqn c0 s4] ep   6000  eps 0.05  eval len 9.82  time nanm  rmse 0.346  (2523s)
+[ddqn c0 s4] ep   7000  eps 0.05  eval len 8.97  time nanm  rmse 0.368  (2814s)
+[ddqn c0 s4] ep   8000  eps 0.05  eval len 8.88  time nanm  rmse 0.379  (3089s)
+[ddqn c0 s4] ep   9000  eps 0.05  eval len 8.24  time nanm  rmse 0.382  (3351s)
+[ddqn c0 s4] ep  10000  eps 0.05  eval len 8.29  time nanm  rmse 0.382  (3624s)
+  final normal    len 8.32  time nanm  reach 0.998  rmse 0.392
+  final empirical len 7.95  time nanm  reach 1.000  rmse 0.378
+  final uniform   len 10.71  time nanm  reach 0.981  rmse 0.450
